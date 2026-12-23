@@ -1,0 +1,47 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# PDF files and local data
+*.pdf
+data/
+uploads/
+
+# Qdrant local storage
+qdrant_storage/
+storage/
+
+# Model files and caches
+models/
+model_cache/
+.cache/
+huggingface_cache/
+
+# Database files
+*.sqlite3
+*.db
+
+# Logs and temporary files
+*.log
+logs/
+temp/
+tmp/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
